@@ -19,7 +19,10 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@views/*": ["./views/*"],
+      "@styles/*": ["./styles/*"],
+      "@locales/*": ["./locales/*"]
     }
   },
   "include": [
