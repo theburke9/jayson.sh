@@ -22,7 +22,8 @@
       "@/*": ["./*"],
       "@views/*": ["./views/*"],
       "@styles/*": ["./styles/*"],
-      "@locales/*": ["./locales/*"]
+      "@locales/*": ["./locales/*"],
+      "@components/*": ["./components/*"]
     }
   },
   "include": [

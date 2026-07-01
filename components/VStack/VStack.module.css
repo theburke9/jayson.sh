@@ -1,0 +1,25 @@
+.vstack {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.xs {
+  gap: var(--spacing-xs, 0.25rem);
+}
+
+.sm {
+  gap: var(--spacing-sm, 0.5rem);
+}
+
+.md {
+  gap: var(--spacing-md, 1rem);
+}
+
+.lg {
+  gap: var(--spacing-lg, 2rem);
+}
+
+.xl {
+  gap: var(--spacing-xl, 4rem);
+}
